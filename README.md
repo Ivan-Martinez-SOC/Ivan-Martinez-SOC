@@ -13,8 +13,8 @@ people from malicious adversaries.
 
 | Name | Tools | Skills |
 | ---- | ----- | ------ |
-| [Adversary Simulation and Vulnerability Assessment](https://github.com/Ivan-Martinez-SOC/Adversary-Simulation-and-Vulnerability-Assessment) | Kali Linux, OpenVAS, Nmap, Metasploit | Vulnerability Assessment, Threat & Vulnerability Management, MITRE ATT&CK Framework, Cyber Kill Chain Framework and Ethical Hacking | 
-| [Secure Network Design Plan](https://github.com/Ivan-Martinez-SOC/Secure-Network-Design-Plan) | None | Network Security and Network Design | 
+| [Network Security Assessment](https://github.com/Ivan-Martinez-SOC/Network-Security-Assessment) | Kali Linux, OpenVAS, Nmap, Metasploit | Vulnerability Assessment, Threat & Vulnerability Management, MITRE ATT&CK Framework, and Cyber Kill Chain Framework | 
+| [Enterprise Secure Network Architecture](https://github.com/Ivan-Martinez-SOC/Enterprise-Secure-Network-Architecture) | None | Network Security and Network Design | 
 
 ### Education
 *Tarrant County College*<br>
