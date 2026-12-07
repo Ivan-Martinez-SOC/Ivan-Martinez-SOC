@@ -9,7 +9,7 @@ focused on conducting accurate alert triage as well as investigating IOCs and ne
 environment. Experienced in documenting detailed case reports. Proactive learner passionate about protecting
 people from malicious adversaries.
 
-### Projects
+### Cybersecurity Projects
 
 | Name | Tools | Skills |
 | ---- | ----- | ------ |
