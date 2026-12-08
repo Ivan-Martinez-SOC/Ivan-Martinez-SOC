@@ -1,6 +1,6 @@
 ### Welcome!
 
-Hi, I'm a cybersecurity practitioner with a background in IT and computer science. I'm passionate about building and working on tech related projects. This page will be used to publish and share all my projects. Feel free to explore and join me on my journey!
+Hi, I'm a cybersecurity practitioner with a background in IT and computer science. This page will be used to publish and share all my projects. Feel free to explore and join me on my journey!
 
 ### Cybersecurity Projects
 
