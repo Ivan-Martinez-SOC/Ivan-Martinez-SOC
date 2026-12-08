@@ -24,7 +24,7 @@ List of ongoing and completed computer science projects.
 
 ### Certifications
 
-List of completed certifications.
+List of completed certifications. You can click on names to verify!
 
 | Name | Badge | Skills |
 | ---- | ----- | ------ |
