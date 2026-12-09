@@ -20,7 +20,7 @@ List of ongoing and completed computer science projects.
 | ---- | ----- | ------ |
 | Algorithms & Data Structures | C | Dynamic Memory Allocation, Pointer Manipulation, and Data Structures |
 | Parallel Computing | C | Multi-threaded Programming, Parallel Processing, Thread Creation and Management, and Systems Programming | 
-| Network Packet Encoding | C | Client-Server Architecture, Network Communication, Checksum Calculation, and Hexadecimal Encoding & Decoding |
+| Network Packet Encoding | C | Client-Server Architecture, Checksum Calculation, Hexadecimal Encoding & Decoding, and Network Programming |
 
 ### Certifications
 
