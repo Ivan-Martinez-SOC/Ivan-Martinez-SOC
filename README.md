@@ -1,8 +1,8 @@
-### Welcome!
+## Welcome!
 
 Hi, I'm a cybersecurity practitioner with a background in IT and computer science. This page will be used to publish and share all my projects. Feel free to explore and join me on my journey!
 
-### Cybersecurity Projects
+## Cybersecurity Projects
 
 List of ongoing and completed cybersecurity projects.
 
@@ -12,7 +12,7 @@ List of ongoing and completed cybersecurity projects.
 | [Network Security Assessment](https://github.com/Ivan-Martinez-SOC/Network-Security-Assessment) | Kali Linux, OpenVAS, Nmap, Metasploit | Vulnerability Assessment, Threat & Vulnerability Management, MITRE ATT&CK Framework, and Cyber Kill Chain Framework | 
 | [Enterprise Secure Network Architecture](https://github.com/Ivan-Martinez-SOC/Enterprise-Secure-Network-Architecture) | None | Network Security and Network Design | 
 
-### Computer Science Projects
+## Computer Science Projects
 
 List of ongoing and completed computer science projects.
 
@@ -22,7 +22,7 @@ List of ongoing and completed computer science projects.
 | Parallel Computing | C | Multi-threaded Programming, Parallel Processing, Thread Creation and Management, and Systems Programming | 
 | [Network Packet Encoding](https://github.com/Ivan-Martinez-SOC/Network-Packet-Encoding) | C | Client-Server Architecture, Checksum Calculation, Hexadecimal Encoding & Decoding, and Network Programming |
 
-### Certifications
+## Certifications
 
 List of completed certifications. You can click on names to verify!
 
