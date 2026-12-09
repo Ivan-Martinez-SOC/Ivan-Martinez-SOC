@@ -19,7 +19,7 @@ List of ongoing and completed computer science projects.
 | Name | Languages | Skills |
 | ---- | ----- | ------ |
 | Algorithms & Data Structures | C | Dynamic Memory Allocation, Pointer Manipulation, and Data Structures |
-| Parallel Computing | C | Multi-threaded Programming, Parallel Processing, Thread Creation and Management, and Systems Programming | 
+| Parallel Computing | C | Multi-threaded Programming, Parallel Processing, Thread Creation and Management, and OS Programming | 
 | [Network Packet Encoding](https://github.com/Ivan-Martinez-SOC/Network-Packet-Encoding) | C | Client-Server Architecture, Checksum Calculation, Hexadecimal Encoding & Decoding, and Network Programming |
 
 ## Certifications
