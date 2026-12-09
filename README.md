@@ -8,7 +8,7 @@ List of ongoing and completed cybersecurity projects.
 
 | Name | Tools | Skills |
 | ---- | ----- | ------ |
-| [SOC Analyst Simulation](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation) | | Security Alert Triage, Incident Investigation, Threat Detection, Incident Response, Log Analysis, Security Event Monitoring, Phishing Analysis, MITRE ATT&CK Framework, and Cyber Kill Chain Framework |
+| SOC Analyst Simulation | | Security Alert Triage, Incident Investigation, Threat Detection, Incident Response, Log Analysis, Security Event Monitoring, Phishing Analysis, MITRE ATT&CK Framework, and Cyber Kill Chain Framework |
 | [Network Security Assessment](https://github.com/Ivan-Martinez-SOC/Network-Security-Assessment) | Kali Linux, OpenVAS, Nmap, Metasploit | Vulnerability Assessment, Threat & Vulnerability Management, MITRE ATT&CK Framework, and Cyber Kill Chain Framework | 
 | [Enterprise Secure Network Architecture](https://github.com/Ivan-Martinez-SOC/Enterprise-Secure-Network-Architecture) | None | Network Security and Network Design | 
 
@@ -20,7 +20,7 @@ List of ongoing and completed computer science projects.
 | ---- | ----- | ------ |
 | Algorithms & Data Structures | C | Dynamic Memory Allocation, Pointer Manipulation, and Data Structures |
 | Parallel Computing | C | Multi-threaded Programming, Parallel Processing, Thread Creation and Management, and Systems Programming | 
-| Network Packet Encoding | C | Client-Server Architecture, Checksum Calculation, Hexadecimal Encoding & Decoding, and Network Programming |
+| [Network Packet Encoding](https://github.com/Ivan-Martinez-SOC/Network-Packet-Encoding) | C | Client-Server Architecture, Checksum Calculation, Hexadecimal Encoding & Decoding, and Network Programming |
 
 ### Certifications
 
