@@ -8,7 +8,7 @@ List of ongoing and completed cybersecurity projects.
 
 | Name | Tools | Skills |
 | ---- | ----- | ------ |
-| SOC Analyst Simulation | | Security Alert Triage, Incident Investigation, Threat Detection, Incident Response, Log Analysis, Security Event Monitoring, Phishing Analysis, MITRE ATT&CK Framework, and Cyber Kill Chain Framework |
+| SOC Analyst Simulation | Splunk, Elastic | Security Alert Triage, Incident Investigation, Threat Detection, Incident Response, Log Analysis, Security Event Monitoring, Phishing Analysis, MITRE ATT&CK Framework, and Cyber Kill Chain Framework |
 | [Network Security Assessment](https://github.com/Ivan-Martinez-SOC/Network-Security-Assessment) | Kali Linux, OpenVAS, Nmap, Metasploit | Vulnerability Assessment, Threat & Vulnerability Management, MITRE ATT&CK Framework, and Cyber Kill Chain Framework | 
 | [Enterprise Secure Network Architecture](https://github.com/Ivan-Martinez-SOC/Enterprise-Secure-Network-Architecture) | None | Network Security and Network Design | 
 
